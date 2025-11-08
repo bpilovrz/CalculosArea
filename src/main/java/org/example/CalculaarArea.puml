@@ -1,0 +1,29 @@
+@startuml
+interface CalcularArea {
+    + calcularArea(): double
+}
+
+class Circulo {
+    - radio: double
+    + Circulo(radio: double)
+    + calcularArea(): double
+}
+
+class Rectangulo {
+    - base: double
+    - altura: double
+    + Rectangulo(base: double, altura: double)
+    + calcularArea(): double
+}
+
+class Triangulo {
+    - base: double
+    - altura: double
+    + Triangulo(base: double, altura: double)
+    + calcularArea(): double
+}
+
+CalcularArea <|.. Circulo
+CalcularArea <|.. Rectangulo
+CalcularArea <|.. Triangulo
+@enduml
